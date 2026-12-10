@@ -10,35 +10,24 @@
       href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap"
       rel="stylesheet"
     />
-    <style>
-      body {
-        font-family: "Libre Baskerville", serif;
-      }
-
-      .team-list {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 2rem;
-        padding: 0;
-        list-style: none;
-      }
-
-      #notre-equipe {
-        text-align: center;
-      }
-    </style>
+    <link rel="stylesheet" href="site.css" />
+    <script defer src="navigation.js"></script>
   </head>
 
   <body>
-    <header>
-        <h1>Projet IHM</h1>
-    </header>
+    <nav class="dock" aria-label="Sommaire">
+      <a href="#projet" aria-current="location">Projet</a>
+      <a href="#entretiens">Entretiens</a>
+      <a href="#equipe">Équipe</a>
+    </nav>
 
     <main>
-      <h2>Questions pour l'interview</h2>
-      <section aria-labelledby="audience-etudiants">
-        <h3 id="audience-etudiants">Audience ciblée : étudiants</h3>
+      <section id="projet">
+        <h1>Projet IHM</h1>
+        <p>Comment les étudiants s’organisent-ils pour travailler ensemble&nbsp;?</p>
+      </section>
+      <section id="entretiens">
+        <h2>Guide d’entretien</h2>
         <ol>
           <li>
             Avez-vous déjà collaboré lorsque vous n’y étiez pas autorisés :
@@ -79,24 +68,20 @@
         </ol>
       </section>
 
-      <section aria-labelledby="notre-equipe">
+      <section id="equipe" aria-labelledby="notre-equipe">
         <h2 id="notre-equipe">Notre équipe</h2>
         <ul class="team-list">
           <li>
-            <h3>Athar Siddique</h3>
-            <p>[Rôle] — <a href="mailto:email1@example.com">[email1@example.com]</a></p>
+            Athar Siddique
           </li>
           <li>
-            <h3>Christian Koffi</h3>
-            <p>[Rôle] — <a href="mailto:email2@example.com">[email2@example.com]</a></p>
+            Christian Koffi
           </li>
           <li>
-            <h3>Anatoly Novikov</h3>
-            <p>[Rôle] — <a href="mailto:email3@example.com">[email3@example.com]</a></p>
+            Anatoly Novikov
           </li>
           <li>
-            <h3>Léo Sabatié</h3>
-            <p>[Rôle] — <a href="mailto:email4@example.com">[email4@example.com]</a></p>
+            Léo Sabatié
           </li>
         </ul>
       </section>
