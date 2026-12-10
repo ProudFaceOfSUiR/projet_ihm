@@ -1,11 +1,105 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="fr">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hello, World!</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projet IHM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Libre Baskerville", serif;
+      }
+
+      .team-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 2rem;
+        padding: 0;
+        list-style: none;
+      }
+
+      #notre-equipe {
+        text-align: center;
+      }
+    </style>
   </head>
+
   <body>
-    <h1>Hello, World!</h1>
+    <header>
+        <h1>Projet IHM</h1>
+    </header>
+
+    <main>
+      <h2>Questions pour l'interview</h2>
+      <section aria-labelledby="audience-etudiants">
+        <h3 id="audience-etudiants">Audience ciblée : étudiants</h3>
+        <ol>
+          <li>
+            Avez-vous déjà collaboré lorsque vous n’y étiez pas autorisés :
+            qu’est-ce qui était compliqué ou simple ?
+          </li>
+          <li>
+            Comment collaborez-vous si vous utilisez des logiciels particuliers
+            (SW/Matlab/etc.) dans le cadre de vos études ?
+          </li>
+          <li>
+            Comment gérez-vous la gestion d’équipe ? Chat WA/drive partagé/Discord ?
+          </li>
+          <li>
+            Comment vous organisez-vous pour organiser un meeting entre membres
+            de projet ?
+          </li>
+          <li>Comment organisez-vous un voyage à plusieurs ?</li>
+          <li>
+            Avez-vous du mal à suivre tous les projets auxquels vous participez ? Exemple : il y a trop de chats similaires sur les plateformes
+              différentes.
+          </li>
+          <li>
+            Quand vous collaborez sur un projet actuel, qu’est-ce qui vous frustre
+            le plus ?
+          </li>
+          <li>
+            Si vous aviez une baguette magique, qu’est-ce que vous souhaiteriez ?
+          </li>
+          <li>
+            Si vous aviez 1000 euros pour résoudre ce souci, quelle solution
+            chercheriez-vous ?
+          </li>
+          <li>Qu’est-ce que vous avez déjà tenté pour résoudre ce problème ?</li>
+          <li>
+            Est-ce que vous utilisez les mêmes ressources qu’il y a quelques années
+            (découverte tardive de bons outils) ?
+          </li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="notre-equipe">
+        <h2 id="notre-equipe">Notre équipe</h2>
+        <ul class="team-list">
+          <li>
+            <h3>Athar Siddique</h3>
+            <p>[Rôle] — <a href="mailto:email1@example.com">[email1@example.com]</a></p>
+          </li>
+          <li>
+            <h3>Christian Koffi</h3>
+            <p>[Rôle] — <a href="mailto:email2@example.com">[email2@example.com]</a></p>
+          </li>
+          <li>
+            <h3>Anatoly Novikov</h3>
+            <p>[Rôle] — <a href="mailto:email3@example.com">[email3@example.com]</a></p>
+          </li>
+          <li>
+            <h3>Léo Sabatié</h3>
+            <p>[Rôle] — <a href="mailto:email4@example.com">[email4@example.com]</a></p>
+          </li>
+        </ul>
+      </section>
+    </main>
   </body>
 </html>
